@@ -1,0 +1,2 @@
+ALTER TABLE employees
+MODIFY COLUMN city VARCHAR(100);
